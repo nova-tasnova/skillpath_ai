@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "290276460254",
+    "project_id": "skillpathai-9c39e",
+    "storage_bucket": "skillpathai-9c39e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:290276460254:android:94aa1d382cc6ee166ea44f",
+        "android_client_info": {
+          "package_name": "com.example.skillpath_ai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCuCY4YoosS4SM0QMb3_ONFOotGEaDqO30"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

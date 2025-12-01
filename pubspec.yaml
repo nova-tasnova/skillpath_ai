@@ -1,0 +1,32 @@
+name: skillpath_ai
+description: "SkillPathAI - Your AI-Powered Learning Path"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.2.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.4.4       # ← Correct latest version
+  provider: ^6.1.2
+  http: ^1.2.2
+  intl: ^0.19.0           # For date formatting
+  table_calendar: ^3.0.9
+  url_launcher: ^6.3.0
+  shared_preferences: ^2.3.2   # For future streaks & settings
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
